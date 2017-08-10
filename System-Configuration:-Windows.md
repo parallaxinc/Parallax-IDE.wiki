@@ -26,7 +26,31 @@ These configuration steps need only be done once per development system.  Once d
       * Choose the default answer for all the rest of the attributes
       * NOTE: pressing ENTER or typing "yes" and pressing ENTER on the _Is this okay? (yes)_ prompt may seem to freeze.  Just give it a moment and Ctrl-C to end it.
     * This will create a package.json file that is required for node operations.
-     
+  * Install nwjs-builder-phoenix
+    * ```$ npm install nwjs-builder-phoenix --save-dev```
+    * This will create a _node_modules_ folder with many node libraries, including nwjs-builder-phoenix
+    * It may finish with a few warnings; this is okay.
+  * Update the package.json file to include the following distribution line in the _scripts_ section
+    * ```"dist": "build --tasks win-x64,linux-x64,mac-x64 --mirror https://dl.nwjs.io/ .",```
+    * Make sure to keep the comma at the end of the line if there's another script already, or append a comma to the script reference previous to where you paste in the distribution line.
+    * Here's an example of the entire package.json file:
+      ```
+      {
+        "name": "parallaxide",
+        "version": "0.12.0",
+        "description": "Testing",
+        "main": "background.js",
+        "scripts": {
+          "dist": "build --tasks win-x64,linux-x64,mac-x64 --mirror https://dl.nwjs.io/ .",
+          "test": "echo \"Error: no test specified\" && exit 1"
+        },
+        "author": "",
+        "license": "ISC",
+        "devDependencies": {
+          "nwjs-builder-phoenix": "^1.14.3"
+        }
+      }
+      ```
   * Install _Innosetup 5.5.9 (non-Unicode)_
     * [http://www.jrsoftware.org/isdl.php](http://www.jrsoftware.org/isdl.php)
     * Check _Install Inno Setup Preprocessor_ option
