@@ -6,7 +6,7 @@ These configuration steps need only be done once per development system.  Once d
   * Install NodeJS
     * [https://nodejs.org/en/](https://nodejs.org/en/)  Used v6.10.3 LTS as of this writing. 
   * Using the Git Bash console, create a folder for packaging
-    * $ mkdir c:/Temp/ParallaxIDEPkg
+    * ```$ mkdir c:/Temp/ParallaxIDEPkg```
   * Using Windows Explorer, copy the _release files_ from the latest Parallax IDE build into the packaging folder
     * The Parallax IDE release files consists of:
       * ___locales__ (folder)
@@ -17,6 +17,16 @@ These configuration steps need only be done once per development system.  Once d
       * __bundle.js__
       * __index.html__
       * __manifest.json__
+  * Initialize folder for node:
+    * ```$ npm init```
+      * Enter "parallaxide" for _name_
+      * Enter proper version for _version_
+      * Enter proper description for the project (can be found on the Chrome Web Store page)
+      * Enter "background.js" for the _entry point_
+      * Choose the default answer for all the rest of the attributes
+      * NOTE: pressing ENTER or typing "yes" and pressing ENTER on the _Is this okay? (yes)_ prompt may seem to freeze.  Just give it a moment and Ctrl-C to end it.
+    * This will create a package.json file that is required for node operations.
+     
   * Install _Innosetup 5.5.9 (non-Unicode)_
     * [http://www.jrsoftware.org/isdl.php](http://www.jrsoftware.org/isdl.php)
     * Check _Install Inno Setup Preprocessor_ option
