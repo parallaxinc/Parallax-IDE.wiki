@@ -51,6 +51,7 @@ These configuration steps need only be done once per development system.  Once d
         }
       }
       ```
+__Possible Installer Setup (unfinished)__
   * Install _Innosetup 5.5.9 (non-Unicode)_
     * [http://www.jrsoftware.org/isdl.php](http://www.jrsoftware.org/isdl.php)
     * Check _Install Inno Setup Preprocessor_ option
