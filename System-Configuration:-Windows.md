@@ -34,7 +34,7 @@ These configuration steps need only be done once per development system.  Once d
       {
         "name": "parallaxide",
         "version": "0.12.0",
-        "description": "Testing",
+        "description": "Write, compile, and download code to your Parallax Boe-Bot Robot or custom BASIC Stamp microcontroller-based electronic creations.",
         "main": "background.js",
         "scripts": {
           "dist": "build --tasks win-x64,linux-x64,mac-x64 --mirror https://dl.nwjs.io/ .",
