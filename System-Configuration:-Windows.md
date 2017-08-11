@@ -48,6 +48,8 @@ These configuration steps need only be done once per development system.  Once d
         }
       }
       ```
+  * Install nw.js
+    * ```$ npm install nwjs --save-dev```
   * Install nwjs-builder-phoenix
     * ```$ npm install nwjs-builder-phoenix --save-dev```
     * This will create a _node_modules_ folder with many node libraries, including nwjs-builder-phoenix
