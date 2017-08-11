@@ -47,6 +47,11 @@ These configuration steps need only be done once per development system.  Once d
         }
       }
       ```
+  * Install nwjs-builder-phoenix
+    * ```$ npm install nwjs-builder-phoenix --save-dev```
+    * This will create a _node_modules_ folder with many node libraries, including nwjs-builder-phoenix
+    * It may finish with a few warnings; this is okay.
+
 __Possible Installer Setup (unfinished)__
   * Install _Innosetup 5.5.9 (non-Unicode)_
     * [http://www.jrsoftware.org/isdl.php](http://www.jrsoftware.org/isdl.php)
