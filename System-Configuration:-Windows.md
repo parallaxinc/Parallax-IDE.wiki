@@ -23,7 +23,8 @@ These configuration steps need only be done once per development system.  Once d
       * Enter proper version for _version_
       * Enter proper description for the project (can be found on the Chrome Web Store page)
       * Enter "background.js" for the _entry point_
-      * Choose the default answer for all the rest of the attributes
+      * Choose the default answer for most of the rest of the attributes
+        * Except _license_ - enter "MIT"
       * NOTE: pressing ENTER or typing "yes" and pressing ENTER on the _Is this okay? (yes)_ prompt may seem to freeze.  Just give it a moment and Ctrl-C to end it.
     * This will create a package.json file that is required for node operations.
   * Update the newly-created package.json file to include the following distribution line in the _scripts_ section
@@ -41,7 +42,7 @@ These configuration steps need only be done once per development system.  Once d
           "test": "echo \"Error: no test specified\" && exit 1"
         },
         "author": "",
-        "license": "ISC",
+        "license": "MIT",
         "devDependencies": {
           "nwjs-builder-phoenix": "^1.14.3"
         }
