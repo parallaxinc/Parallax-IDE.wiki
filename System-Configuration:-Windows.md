@@ -61,4 +61,4 @@ __Possible Installer Setup (unfinished)__
     * If you chose to run Inno Setup, just close the _Open_ dialog for now
 
 ## Package
-After configuration (above), follow the [Package steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-Windows).
+After configuration (above), follow the [Package steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All-Platforms).
