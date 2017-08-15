@@ -4,12 +4,18 @@ These steps need to be performed on a [pre-configured development system](https:
 
   * Build Parallax IDE
     * Use the steps shown in the repository's readme.md file
+  * Remove "Update" message (which doesn't work properly wrapped in NW.js)
+    * Remove the _...runtime.onInstalled..._ function from the _background.js_ file
+        ```
+        chrome.runtime.onInstalled.addListener(function(evt){
+          chrome.storage.local.set({newVersion: 'newVersion'});
+        });
+        ```
   * Package Parallax IDE for Window, Macintosh, and Linux
-    * ```$ npm run dist```
-    * This will create a _dist_ folder containing a subfolder for each platform target
+    * ```$ ./node_modules/.bin/build --chrome-app --win --x64 ./src```
+    * This will create a _dist_ folder containing a subfolder for the platform target(s)
   * Clean Up
-    * Explore each target folder in the _dist_ folder and remove every _package.*_ file
-      * These are only good for NWJS projects, not for Chrome App projects, and will prevent the app from starting properly
+    * An apparent bug in nwjs-builder-phoenix mangles the icon resources.  Use the application __ResourceHacker__ to remove the icon resources from the windows target _Parallax IDE.exe_ executable and replace them with the icon.ico resource.
   * Test
     * Perform normal testing on the app
       * If you receive a message indicating "Your profile can not be used because it is from a newer version of NW.js.", the following is useful:
