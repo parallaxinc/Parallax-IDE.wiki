@@ -16,6 +16,7 @@ These steps need to be performed on a [pre-configured development system](https:
     * This will create a _dist_ folder containing a subfolder for the platform target(s)
   * Clean Up
     * An apparent bug in nwjs-builder-phoenix mangles the icon resources.  Use the application __ResourceHacker__ to remove the icon resources from the windows target _Parallax IDE.exe_ executable and replace them with the icon.ico resource.
+      * Note that Windows Explorer often won't update right away; changing the filename may fix this.
   * Test
     * Perform normal testing on the app
       * If you receive a message indicating "Your profile can not be used because it is from a newer version of NW.js.", the following is useful:
