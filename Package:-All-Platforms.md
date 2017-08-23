@@ -25,6 +25,7 @@ These steps need to be performed on a [pre-configured development system](https:
       * Click the Add Resource button
       * Save the updated executable
         * This results in a nicely anti-aliased icon at every resolution.
+      * Delete the auto-created Parallax IDE_original.exe file
     * Note that Windows Explorer often won't update right away.  Clear the icon cache to fix this.
       * Win7: ```$ ie4uinit.exe -ClearIconCache```
       * Win10: ```$ ie4uinit.exe -show```
