@@ -25,7 +25,9 @@ These steps need to be performed on a [pre-configured development system](https:
       * Click the Add Resource button
       * Save the updated executable
         * This results in a nicely anti-aliased icon at every resolution.
-    * Note that Windows Explorer often won't update right away; changing the filename may fix this - restarts don't seem to fix it, but the problem only exists on the system that built it.
+    * Note that Windows Explorer often won't update right away.  Clear the icon cache to fix this.
+      * Win7: ```$ ie4uinit.exe -ClearIconCache```
+      * Win10: ```$ ie4uinit.exe -show```
   * Test
     * Perform normal testing on the app
       * If you receive a message indicating "Your profile can not be used because it is from a newer version of NW.js.", the following is useful:
