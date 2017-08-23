@@ -4,7 +4,7 @@ These steps need to be performed on a [pre-configured development system](https:
 
   * Build Parallax IDE
     * Use the steps shown in the repository's readme.md file
-  * Remove "Update" message (which doesn't work properly wrapped in NW.js)
+  * Remove "Update" message (which doesn't work properly when wrapped in NW.js)
     * Remove the _...runtime.onInstalled..._ function from the _background.js_ file
         ```
         chrome.runtime.onInstalled.addListener(function(evt){
