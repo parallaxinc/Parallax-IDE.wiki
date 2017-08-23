@@ -29,14 +29,13 @@ These steps need to be performed on a [pre-configured development system](https:
     * Note that Windows Explorer often won't update right away.  Clear the icon cache to fix this.
       * Win7: ```$ ie4uinit.exe -ClearIconCache```
       * Win10: ```$ ie4uinit.exe -show```
+  * Run InnoSetup
+    * _File > Open_ the .spec file: ...\package\parallaxide-installer.iss_
+    * Select _Build > Compile_
+    * Now the installer executable will be in the __./dist__ subfolder.
   * Test
     * Perform normal testing on the app
       * If you receive a message indicating "Your profile can not be used because it is from a newer version of NW.js.", the following is useful:
         * https://github.com/nwjs/nw.js/issues/5761
           * Note: Also look for and delete the "__MSG_appName__" folder in %LOCALAPPDATA% as the Parallax IDE manifest uses that text.
         * http://docs.nwjs.io/en/latest/References/Command%20Line%20Options/#-user-data-dir
-
-  * Run InnoSetup
-    * _File > Open_ the .spec file: ...\package\parallaxide-installer.iss_
-    * Select _Build > Compile_
-    * Now the installer executable will be in the __./dist__ subfolder.
