@@ -24,8 +24,7 @@ These steps need to be performed on a [pre-configured development system](https:
           * Note: Also look for and delete the "__MSG_appName__" folder in %LOCALAPPDATA% as the Parallax IDE manifest uses that text.
         * http://docs.nwjs.io/en/latest/References/Command%20Line%20Options/#-user-data-dir
 
-__Possible installer (unfinished)__
-    * Run InnoSetup
-      * _File > Open_ the .spec file: _C:\Users\{username}\PycharmProjects\BlocklyPropClient\package\blocklypropclient-installer.iss_
+* Run InnoSetup
+      * _File > Open_ the .spec file: ...\package\parallaxide-installer.iss_
       * Select _Build > Compile_
     * Now the installer executable will be in the __./dist__ subfolder.
