@@ -15,7 +15,7 @@ These steps need to be performed on a [pre-configured development system](https:
     * ```$ ./node_modules/.bin/build --chrome-app --win --x64 --mac --x64 ./src```
     * This will create a _dist_ folder containing a subfolder for the platform target(s)
   * Clean Up
-    * Unfortunately, nwjs-builder-phoenix mangles the icon resources.  Use the application __ResourceHacker__ to remove the icon resources from the windows target _Parallax IDE.exe_ executable and replace them with the icon.ico resource.
+    * Unfortunately, nwjs-builder-phoenix mangles the executable's icon resources.  Use the application __ResourceHacker__ to remove the icon resources from the windows target _Parallax IDE.exe_ executable and replace them with the icon.ico resource.
       * Open Resource Hacker
       * File > Open, and select the Parallax IDE.exe
       * Select the _Icon Group_ and press Ctrl+D
