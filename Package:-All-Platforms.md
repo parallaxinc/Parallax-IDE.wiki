@@ -11,7 +11,7 @@ These steps need to be performed on a [pre-configured development system](https:
           chrome.storage.local.set({newVersion: 'newVersion'});
         });
         ```
-  * Package Parallax IDE for Window, Macintosh, and Linux
+  * Package Parallax IDE for Windows, Macintosh, and Linux
     * ```$ ./node_modules/.bin/build --chrome-app --win --x64 ./src```
     * This will create a _dist_ folder containing a subfolder for the platform target(s)
   * Clean Up
