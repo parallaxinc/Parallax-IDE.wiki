@@ -31,7 +31,11 @@ Some of these configuration steps may need to be performed each time you package
         * Except _license_ - enter "MIT"
       * NOTE: pressing ENTER or typing "yes" and pressing ENTER on the _Is this okay? (yes)_ prompt may seem to freeze.  Just give it a moment and Ctrl-C to end it.
     * This will create a package.json file that is required for node operations.
-  * Update the src subfolder's manifest.json file to include the build settings.
+  * Update the src subfolder's manifest.json file to include details the build settings.
+    * Adjust details (some are variables that don't work in this context)
+      * Update the _name_ attribute's value to be ```"Parallax IDE"```
+      * Include a new attribute, _companyName_: ```"companyName": "Parallax Inc.",```
+      * Update the _description_ attribute's value to be ```"Write, compile, and download code to your Parallax Boe-Bot Robot or custom BASIC Stamp microcontroller-based electronic creations."```
     * Find the _app_ section (should be near the end), locate it's ending '}', add a comma ',' after it followed by the _build_ and _window_ sections below
     * 
 ```
