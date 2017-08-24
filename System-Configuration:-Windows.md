@@ -1,4 +1,4 @@
-These configuration steps need only be done once per development system.  Once done, follow the [Package Steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All_Platforms).
+Some of these configuration steps may need to be performed each time you package.  Once done, follow the [Package Steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All_Platforms).
 
 ## Windows Configuration
 
