@@ -12,7 +12,8 @@ Some of these configuration steps may need to be performed each time you package
   * Create a subfolder for the app contents
     * ```$ cd c:/Temp/ParallaxIDEPkg```
     * ```$ mkdir app```
-  * Using Windows Explorer, copy the _release files_ from the latest Parallax IDE build into the packaging folder's app subfolder
+  * Using Windows Explorer, copy the _drivers_ and _package_ subfolders (from the local Parallax IDE repository's _repackage_ branch) into the packaging folder c:/Temp/ParallaxIDEPkg
+  * Using Windows Explorer, copy the _release files_ from the latest Parallax IDE build into the packaging folder's _app_ subfolder c:/Temp/ParallaxIDEPkg/app
     * The Parallax IDE release files consists of:
       * ___locales__ (folder)
       * __assets__ (folder)
@@ -22,7 +23,6 @@ Some of these configuration steps may need to be performed each time you package
       * __bundle.js__
       * __index.html__
       * __manifest.json__
-  * Copy the _drivers_ and _package_ subfolders (from the local Parallax IDE repository's _repackage_ branch) into the packaging folder c:/Temp/ParallaxIDEPkg
   * Initialize packaging root folder for node:
     * ```$ cd c:/Temp/ParallaxIDEPkg```
     * ```$ npm init```
