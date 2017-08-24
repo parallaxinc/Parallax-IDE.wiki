@@ -7,10 +7,10 @@ Some of these configuration steps may need to be performed each time you package
     * [https://nodejs.org/en/](https://nodejs.org/en/)  Used v6.10.3 LTS as of this writing. 
   * Using the Git Bash console, create a folder for packaging
     * ```$ mkdir c:/Temp/ParallaxIDEPkg```
-  * Create a subfolder for the release file source
+  * Create a subfolder for the app contents
     * ```$ cd c:/Temp/ParallaxIDEPkg```
-    * ```$ mkdir src```
-  * Using Windows Explorer, copy the _release files_ from the latest Parallax IDE build into the packaging folder's src subfolder
+    * ```$ mkdir app```
+  * Using Windows Explorer, copy the _release files_ from the latest Parallax IDE build into the packaging folder's app subfolder
     * The Parallax IDE release files consists of:
       * ___locales__ (folder)
       * __assets__ (folder)
@@ -31,7 +31,7 @@ Some of these configuration steps may need to be performed each time you package
         * Except _license_ - enter "MIT"
       * NOTE: pressing ENTER or typing "yes" and pressing ENTER on the _Is this okay? (yes)_ prompt may seem to freeze.  Just give it a moment and Ctrl-C to end it.
     * This will create a package.json file that is required for node operations.
-  * Update the src subfolder's manifest.json file to include details the build settings.
+  * Update the app subfolder's manifest.json file to include details the build settings.
     * Adjust details (some are variables that don't work in this context)
       * Update the _name_ attribute's value to be ```"Parallax IDE"```
       * Include a new attribute, _companyName_: ```"companyName": "Parallax Inc.",```
