@@ -3,6 +3,8 @@ Some of these configuration steps may need to be performed each time you package
 ## Windows Configuration
 
   * Install _Git_
+  * Clone the Parallax-IDE repository
+  * Checkout the _repackage_ branch
   * Install NodeJS
     * [https://nodejs.org/en/](https://nodejs.org/en/)  Used v6.10.3 LTS as of this writing. 
   * Using the Git Bash console, create a folder for packaging
@@ -20,6 +22,7 @@ Some of these configuration steps may need to be performed each time you package
       * __bundle.js__
       * __index.html__
       * __manifest.json__
+  * Copy the _drivers_ and _package_ subfolders (from the local Parallax IDE repository's _repackage_ branch) into the packaging folder c:/Temp/ParallaxIDEPkg
   * Initialize packaging root folder for node:
     * ```$ cd c:/Temp/ParallaxIDEPkg```
     * ```$ npm init```
