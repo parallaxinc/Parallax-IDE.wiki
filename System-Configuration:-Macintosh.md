@@ -32,7 +32,6 @@ Some of these configuration steps may need to be performed each time you package
       * Enter "background.js" for the _entry point_
       * Choose the default answer for most of the rest of the attributes
         * Except _license_ - enter "MIT"
-      * NOTE: pressing ENTER or typing "yes" and pressing ENTER on the _Is this okay? (yes)_ prompt may seem to freeze.  Just give it a moment and Ctrl-C to end it.
     * This will create a package.json file that is required for node operations.
   * Update the app subfolder's manifest.json file to include details the build settings.
     * Adjust details (some are variables that don't work in this context)
