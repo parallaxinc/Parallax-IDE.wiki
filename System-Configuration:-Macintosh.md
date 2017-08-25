@@ -7,13 +7,13 @@ Some of these configuration steps may need to be performed each time you package
   * Checkout the _repackage_ branch
   * Install NodeJS
     * [https://nodejs.org/en/](https://nodejs.org/en/)  Used v6.10.3 LTS as of this writing. 
-  * Using the Git Bash console, create a folder for packaging
-    * ```$ mkdir c:/Temp/ParallaxIDEPkg```
+  * Using the console, create a folder for packaging
+    * ```$ mkdir ~/Projects/ParallaxIDEPkg```
   * Create a subfolder for the app contents
-    * ```$ cd c:/Temp/ParallaxIDEPkg```
+    * ```$ cd ~/Projects/ParallaxIDEPkg```
     * ```$ mkdir app```
-  * Using Windows Explorer, copy the _drivers_ and _package_ subfolders (from the local Parallax IDE repository's _repackage_ branch) into the packaging folder c:/Temp/ParallaxIDEPkg
-  * Using Windows Explorer, copy the _release files_ from the latest Parallax IDE build into the packaging folder's _app_ subfolder c:/Temp/ParallaxIDEPkg/app
+  * Using Finder, copy the _drivers_ and _package_ subfolders (from the local Parallax IDE repository's _repackage_ branch) into the packaging folder ~/Projects/ParallaxIDEPkg
+  * Using Finder, copy the _release files_ from the latest Parallax IDE build into the packaging folder's _app_ subfolder ~/Projects/ParallaxIDEPkg/app
     * The Parallax IDE release files consists of:
       * ___locales__ (folder)
       * __assets__ (folder)
@@ -24,7 +24,7 @@ Some of these configuration steps may need to be performed each time you package
       * __index.html__
       * __manifest.json__
   * Initialize packaging root folder for node:
-    * ```$ cd c:/Temp/ParallaxIDEPkg```
+    * ```$ cd ~/Projects/ParallaxIDEPkg```
     * ```$ npm init```
       * Enter "parallaxide" for _name_
       * Enter proper version for _version_
@@ -117,13 +117,6 @@ Some of these configuration steps may need to be performed each time you package
     * ```$ npm install nwjs-builder-phoenix --save-dev```
     * This will create a _node_modules_ folder with many node libraries, including nwjs-builder-phoenix
     * It may finish with a few warnings; this is okay.
-
-Install Setup Tool
-  * Install _Innosetup 5.5.9 (non-Unicode)_
-    * [http://www.jrsoftware.org/isdl.php](http://www.jrsoftware.org/isdl.php)
-    * Check _Install Inno Setup Preprocessor_ option
-    * Check _Create a desktop shortcut_ option
-    * If you chose to run Inno Setup, just close the _Open_ dialog for now
 
 ## Package
 After configuration (above), follow the [Package steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All-Platforms).
