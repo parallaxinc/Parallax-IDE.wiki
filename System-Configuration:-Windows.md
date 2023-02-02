@@ -1,6 +1,30 @@
-Some of these configuration steps may need to be performed each time you package.  Once done, follow the [Package Steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All_Platforms).
+In early 2023, it became necessary to package and release Parallax IDE differently than before.  The Windows Configuration thus is shown below with two different options: _nwjs wrapped_ and _original/deprecated_.  Follow the appropriate section only.
 
-## Windows Configuration
+## Windows Configuration (nwjs wrapped)
+These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-Windows).
+
+* Install _Git_ if necessary
+* Install _Git LFS_ if necessary
+* Clone the _BlocklyPropLauncher_ repository
+  * From the command line...
+  * _$ git clone https://github.com/parallaxinc/BlocklyPropLauncher.git_
+  * _$ cd BlocklyPropLauncher_
+  * _$ git checkout {branch}_
+* Install Parallax Code Signing Hardware plus Drivers
+  * {This process is complicated and has not been documented by Parallax}
+* Install [Inno Setup](http://www.jrsoftware.org/isdl.php) to create a Windows installer (during the build process).
+* Install [Resource Tuner](http://www.heaventools.com/download-resource-editor.htm) to edit the internal resources (Icons, names, versions, and descriptions) of the nw.exe wrapper for BlocklyProp Launcher.
+* Install [IcoFx](https://icofx.ro) (if needed) to edit the .ico (Win) and/or .icns (Mac)
+
+## Build and Package (nwjs wrapped)
+After configuration (above), follow the [Build and Package steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-Windows).
+
+
+***
+
+
+## Windows Configuration (original/deprecated)
+Some of these configuration steps may need to be performed each time you package.  Once done, follow the [Package Steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-Windows).
 
   * Install _Git_
   * Clone the Parallax-IDE repository
@@ -125,5 +149,5 @@ Install Setup Tool
     * Check _Create a desktop shortcut_ option
     * If you chose to run Inno Setup, just close the _Open_ dialog for now
 
-## Package
+## Package (original/deprecated)
 After configuration (above), follow the [Package steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All-Platforms).
