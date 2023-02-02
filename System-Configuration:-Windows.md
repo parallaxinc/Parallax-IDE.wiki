@@ -24,7 +24,7 @@ After configuration (above), follow the [Build and Package steps](https://github
 
 
 ## Windows Configuration (original/deprecated)
-Some of these configuration steps may need to be performed each time you package.  Once done, follow the [Package Steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-Windows).
+Some of these configuration steps may need to be performed each time you package.  Once done, follow the [Package Steps](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All-Platforms).
 
   * Install _Git_
   * Clone the Parallax-IDE repository
