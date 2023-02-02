@@ -1,4 +1,4 @@
-These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/Parallax-IDE/wiki/Developers) every time a new installation package is desired.
+These steps are for building and packaging using the pre-2023 original method and need to be performed on a [pre-configured development system](https://github.com/parallaxinc/Parallax-IDE/wiki/Developers) every time a new installation package is desired.
 
 ## Packaging (All Platforms) [original/deprecated steps]
 
