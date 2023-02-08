@@ -50,7 +50,7 @@ These steps (below) need to be performed every time a new installation package i
   * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeReleaseWin_
-        * This builds and stores the application files in the **<project folder>/release** subfolder and also into the **<project folder>/package/win-resources/nwjs/dependencies** subfolder
+        * This builds and stores the application files in the **<project folder>/release** subfolder and also into the **<project folder>/package/win-resources/nwjs/dependencies/package.nw** subfolder (see Note)
   * Package Parallax IDE
     * Run Inno Setup Compiler
     * Open the installer script
@@ -61,6 +61,8 @@ These steps (below) need to be performed every time a new installation package i
     * Now the installer executable will be in the **./release_exe** subfolder
     * Rename the installer to: Setup-Parallax-IDE-v#.#.#.exe __;where # is the proper application version number__
     * Code-sign the installer
+
+Note: The Chrome App must be placed in raw _release_ form (no zipping of folder as was done in the past) so that nwjs launches it with the same chrome_app_id each time, in order to not break the local storage api's ability to find the previous session's files
 
 ### Additional Notes
   * [Inno Setup](http://www.jrsoftware.org/isdl.php) is used to create a Windows installer.
