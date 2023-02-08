@@ -59,6 +59,7 @@ These steps (below) need to be performed every time a new installation package i
     * Now the installer executable will be in the **./release_exe** subfolder
     * Rename the installer to: Setup-Parallax-IDE-v#.#.#.exe __;where # is the proper application version number__
     * Code-sign the installer
+
   * Additional Notes
     * [Inno Setup](http://www.jrsoftware.org/isdl.php) is used to create a Windows installer.
     * Need to use [Resource Tuner](http://www.heaventools.com/download-resource-editor.htm) to edit the internal resources (Icons, names, versions, and descriptions) of the nw.exe (later BlocklyProp Launcher.ede).
