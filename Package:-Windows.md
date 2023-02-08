@@ -1,20 +1,8 @@
-These steps are for building and packaging using the _2023 nwjs wrapped_ method and needs to be performed on a [pre-configured development system](https://github.com/parallaxinc/Parallax-IDE/wiki/System-Configuration:-Windows) every time a new installation package is desired.
+These steps are for building and packaging using the _2023 nwjs wrapped_ method and are to be performed on a [pre-configured development system](https://github.com/parallaxinc/Parallax-IDE/wiki/System-Configuration:-Windows).
 
-## Windows Packaging (nwjs wrapped)
-  * Checkout the desired Parallax IDE version
-    * Open a command window
-    * Check out the needed branch from the _Parallax-IDE_ repository
-      * in Git command line: 
-        * _$ cd C:\Users\{username}\{folder}\Parallax-IDE_
-        * _$ git checkout origin {branch}_
-    * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Windows
-  * Make Release
-    * Run the build script from within the repository directory:
-      * _$ ./MakeRelease_
-        * This builds and stores the application files in the **./release** subfolder
-      * Zip up the contents of the **./release** subfolder (the contents, not the folder)
-      * Store the zip in the root folder as file PIDE_v#.#.#.zip __;where # is the proper application version number__
-        * _IMPORTANT_ Delete any previous PIDE*.zip archives (or the script in the "Append..." step below may fail)
+The first steps (below) need to be performed _only_ when an updated version of nwjs is needed.
+
+## Update nwjs
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Save it to **<project folder>/package/win-resources/nwjs/**
@@ -33,11 +21,8 @@ These steps are for building and packaging using the _2023 nwjs wrapped_ method 
         * **CompanyShortName:** Parallax
         * **ProductShortName:** Parallax IDE
       * Save the nw-v#*.exe file 
-  * Append the zipped-up PIDE release package to the updated nw.exe and rename
-    * From inside the **<project_folder>/package/win-resources/nwjs/dependencies/** folder...
-      * Open a CMD window (not Git Bash)
-      * Run this command: ```copy /b ..\nw-v*.exe + ..\..\..\..\PIDE_v*.zip ParallaxIDE.exe```
-      * Choose Yes when asked to overwrite the ParallaxIDE.exe
+  * Copy (don't move) the touched-up nw-v#*.exe file into the **<project folder>/package/win-resources/nwjs/dependencies/** folder
+  * Rename the newly-copied nw-v#*.exe file (in the **<project folder>/package/win-resources/nwjs/dependencies/** folder) to **ParallaxIDE.exe**
   * Touch up **ParallaxIDE.exe** product version
     * Open newly-created **dependencies/ParallaxIDE.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
@@ -46,6 +31,24 @@ These steps are for building and packaging using the _2023 nwjs wrapped_ method 
         * Click the "F" button to update the FileVersion string.  Remove the build value, if desired
       * Save the file, ParallaxIDE.exe
     * Code-sign the ParallaxIDE.exe
+  * This file is now the target executable to run the Parallax IDE app once the app files have been placed (in the steps below)
+
+---
+
+These steps (below) need to be performed every time a new installation package is desired.
+
+## Windows Packaging (nwjs wrapped)
+  * Checkout the desired Parallax IDE version
+    * Open a command window
+    * Check out the needed branch from the _Parallax-IDE_ repository
+      * in Git command line: 
+        * _$ cd C:\Users\{username}\{folder}\Parallax-IDE_
+        * _$ git checkout origin {branch}_
+    * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Windows
+  * Make Release
+    * Run the build script from within the repository directory:
+      * _$ ./MakeReleaseWin_
+        * This builds and stores the application files in the **<project folder>/release** subfolder and also into the **<project folder>/package/win-resources/nwjs/dependencies** subfolder
   * Package Parallax IDE
     * Run Inno Setup Compiler
     * Open the installer script
