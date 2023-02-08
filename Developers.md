@@ -10,4 +10,6 @@ These steps need only be done once per development system used.
 
 ## Packaging
 These steps need to be performed on the pre-configured development system every time a new package is desired.
-* [All Platforms](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All-Platforms)
+* [Windows](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-Windows)
+
+* [All Platforms](https://github.com/parallaxinc/Parallax-IDE/wiki/Package:-All-Platforms) (deprecated steps)
