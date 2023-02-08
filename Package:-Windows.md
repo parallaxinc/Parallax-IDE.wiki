@@ -1,5 +1,7 @@
 These steps are for building and packaging using the _2023 nwjs wrapped_ method and are to be performed on a [pre-configured development system](https://github.com/parallaxinc/Parallax-IDE/wiki/System-Configuration:-Windows).
 
+---
+
 The first steps (below) need to be performed _only_ when an updated version of nwjs is needed.
 
 ## Update nwjs
