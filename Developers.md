@@ -7,6 +7,7 @@ Build instructions for Parallax IDE are in the repository's readme.md file; howe
 ## System Configuration
 These steps need only be done once per development system used.
 * [Windows](https://github.com/parallaxinc/Parallax-IDE/wiki/System-Configuration:-Windows)
+* [Mac](https://github.com/parallaxinc/Parallax-IDE/wiki/System-Configuration:-Mac)
 
 ## Packaging
 These steps need to be performed on the pre-configured development system every time a new package is desired.
