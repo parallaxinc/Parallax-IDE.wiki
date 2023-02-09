@@ -4,7 +4,7 @@ These steps are for building and packaging using the _2023 nwjs wrapped_ method 
 
 The first steps (below) need to be performed _only_ when an updated version of nwjs is needed.
 
-## Update nwjs
+## Update nwjs [rare]
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Save it to **<project folder>/package/win-resources/nwjs/**
