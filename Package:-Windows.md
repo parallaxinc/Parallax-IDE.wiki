@@ -62,7 +62,7 @@ These steps (below) need to be performed every time a new installation package i
     * Rename the installer to: Setup-Parallax-IDE-v#.#.#.exe __;where # is the proper application version number__
     * Code-sign the installer
 
-Note: The Chrome App must be placed in raw _release_ form (no zipping of folder as was done in the past) so that nwjs launches it with the same chrome_app_id each time, in order to not break the local storage api's ability to find the previous session's files
+Note: The Chrome App must be placed in raw _release_ form (no zipping of folder as was done in the past) so that nwjs launches it with the same chrome.runtime.id each time, in order to not break the local storage api's ability to find the previous session's files.  The issue of starting each time with a different chrome.runtime.id was discussed [here](https://github.com/nwjs/nw.js/issues/7778), which relates to the [domain](http://docs.nwjs.io/en/latest/References/Manifest%20Format/#quick-start) setting, and also [here](https://github.com/nwjs/nw.js/issues/5970), which relates to the [package your app](https://docs.nwjs.io/en/latest/For%20Users/Package%20and%20Distribute/#package-your-app) techniques, but only the latter solution seems to solve the problem in this case.
 
 ### Additional Notes
   * [Inno Setup](http://www.jrsoftware.org/isdl.php) is used to create a Windows installer.
