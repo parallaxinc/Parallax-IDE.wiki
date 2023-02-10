@@ -45,9 +45,9 @@ These steps (below) need to be performed every time a new installation package i
       * in Git command line: 
         * _$ cd /Users/{username}/{folder}/Parallax-IDE_
         * _$ git checkout origin {branch}_
-  * Create **./dist** and **./release** subfolders if necessary
-    * If **./dist** doesn't exist:  _$ mkdir dist_
+  * Create **./release** and **./dist/../app.nw** subfolders if necessary
     * If **./release** doesn't exist:  _$ mkdir release_
+    * If **./dist/ParallaxIDE.app/Contents/Resources/app.nw** doesn't exist:  _$ mkdir dist/ParallaxIDE.app/Contents/Resources/app.nw_
   * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeReleaseMac_
