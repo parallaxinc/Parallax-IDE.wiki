@@ -48,7 +48,7 @@ These steps (below) need to be performed every time a new installation package i
   * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeReleaseMac_
-        * This builds and stores the application files in the **<project folder>/release** subfolder and also into the **<project folder>/dist/ParallaxIDE.app/Contents/Resources/app.nw subfolder (see Note)
+        * This builds and stores the application files in the **<project folder>/release** subfolder and also into the **<project folder>/dist/ParallaxIDE.app/Contents/Resources/app.nw** subfolder (see Note)
         * If the above script doesn't work, this can be achieved in Finder by...
           * navigating to the **./dist** subfolder,
           * finding the ParallaxIDE app,
