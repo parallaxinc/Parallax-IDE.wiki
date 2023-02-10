@@ -45,6 +45,9 @@ These steps (below) need to be performed every time a new installation package i
       * in Git command line: 
         * _$ cd /Users/{username}/{folder}/Parallax-IDE_
         * _$ git checkout origin {branch}_
+    * Set execute permissions on mac scripts (if necessary)
+      * _$ cd package_
+      * _$ chmod 7ff mac_app_*.sh_
   * Create **./release** and **./dist/../app.nw** subfolders if necessary
     * If **./release** doesn't exist:  _$ mkdir release_
     * If **./dist/ParallaxIDE.app/Contents/Resources/app.nw** doesn't exist:  _$ mkdir dist/ParallaxIDE.app/Contents/Resources/app.nw_
