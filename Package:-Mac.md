@@ -30,9 +30,10 @@ The first steps (below) need to be performed _only_ when an updated version of n
       * Set the "Bundle display name" value to "Parallax IDE" (including quotes; that's important)
       * Note that the "Executable file" should already be nwjs
       * Set the "Icon file" value to ParallaxIDE.icns
+        * The case must exactly match that of the file
       * Set the "Bundle versions string, short" value to the proper Major, Minor, and Release number of the Parallax IDE app
       * All the rest can stay as-is.  Save the file and quit XCode.
-    * NOTE: The app bundle's icon may not appear properly in Finder right away.  It will resolve itself when the app bundle is signed in later steps, below.
+    * NOTE: The app bundle's icon may not appear properly in Finder right away.  It will resolve itself when the app bundle is signed in later steps, below, as long as the case-sensitive name exactly matches the file.
 
 ---
 
